@@ -3,8 +3,8 @@ syntax = "proto3";
 package product;
 
 service ProductService {
-    rpc CheckStock (CheckStockRequest) returns (CheckStockResponse)
-    rpc GetProduct (GetProductRequest) returns (GetProductResponse)
+    rpc CheckStock (CheckStockRequest) returns (CheckStockResponse);
+    rpc GetProduct (GetProductRequest) returns (GetProductResponse);
 }
 
 message CheckStockRequest {
